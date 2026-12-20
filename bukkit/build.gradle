@@ -14,20 +14,22 @@ repositories {
     maven { url 'https://repo.papermc.io/repository/maven-public/' }
     maven { url 'https://jitpack.io' }
     maven { url 'https://maven.devs.beer/' }
+    mavenCentral()
 }
 
 dependencies {
+    compileOnly 'org.jetbrains:annotations:24.1.0' // o 26.0.x
+
     compileOnly 'org.spigotmc:spigot-api:1.20.1-R0.1-SNAPSHOT'
-
     compileOnly 'me.clip:placeholderapi:2.12.3'
-    compileOnly 'dev.lone:api-itemsadder:4.0.10'
+    compileOnly 'beer.devs:itemsadder-api:4.0.18-beta-10'
 
-    api 'de.tr7zw:item-nbt-api:2.16.0'
-    api 'com.github.cryptomorin:XSeries:13.7.1'
+    api 'de.tr7zw:item-nbt-api:2.16.2'
+    api 'com.github.cryptomorin:XSeries:14.1.0'
 
-    // Projects implementation
     implementation project(':common')
 }
+
 
 
 shadowJar {
